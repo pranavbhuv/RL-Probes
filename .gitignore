@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# Claude Code local settings
+.claude/
+
+# Large / regenerable artifacts — keep the repo lean
+# (activation tensors, tens of MB each)
+*.npz
+# (trained LoRA weights, regenerable)
+outputs/rl_adapter/
+
+# Hugging Face model cache, if it ever lands locally
+.cache/
+hf_cache/
+
+# Logs embed absolute home paths (your username); uncomment to exclude
+# outputs/*.log

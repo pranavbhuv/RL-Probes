@@ -1,0 +1,15 @@
+{"id": 99, "algo": "gcd", "difficulty_hint": "easy", "k": 8, "n_pass": 7, "solve_rate": 0.875, "label": 0}
+{"id": 108, "algo": "gcd", "difficulty_hint": "hard", "k": 8, "n_pass": 5, "solve_rate": 0.625, "label": 0}
+{"id": 11, "algo": "merge_sort", "difficulty_hint": "hard", "k": 8, "n_pass": 3, "solve_rate": 0.375, "label": 1}
+{"id": 67, "algo": "insertion_sort", "difficulty_hint": "medium", "k": 8, "n_pass": 3, "solve_rate": 0.375, "label": 1}
+{"id": 131, "algo": "fibonacci", "difficulty_hint": "medium", "k": 8, "n_pass": 5, "solve_rate": 0.625, "label": 0}
+{"id": 125, "algo": "fibonacci", "difficulty_hint": "medium", "k": 8, "n_pass": 3, "solve_rate": 0.375, "label": 1}
+{"id": 104, "algo": "gcd", "difficulty_hint": "medium", "k": 8, "n_pass": 4, "solve_rate": 0.5, "label": 0}
+{"id": 78, "algo": "insertion_sort", "difficulty_hint": "hard", "k": 8, "n_pass": 5, "solve_rate": 0.625, "label": 0}
+{"id": 123, "algo": "fibonacci", "difficulty_hint": "medium", "k": 8, "n_pass": 0, "solve_rate": 0.0, "label": 0}
+{"id": 92, "algo": "linear_search", "difficulty_hint": "hard", "k": 8, "n_pass": 8, "solve_rate": 1.0, "label": 0}
+{"id": 150, "algo": "is_palindrome", "difficulty_hint": "easy", "k": 8, "n_pass": 1, "solve_rate": 0.125, "label": 1}
+{"id": 56, "algo": "bubble_sort", "difficulty_hint": "easy", "k": 8, "n_pass": 3, "solve_rate": 0.375, "label": 1}
+{"id": 130, "algo": "fibonacci", "difficulty_hint": "medium", "k": 8, "n_pass": 3, "solve_rate": 0.375, "label": 1}
+{"id": 36, "algo": "binary_search", "difficulty_hint": "easy", "k": 8, "n_pass": 8, "solve_rate": 1.0, "label": 0}
+{"id": 73, "algo": "insertion_sort", "difficulty_hint": "medium", "k": 8, "n_pass": 8, "solve_rate": 1.0, "label": 0}

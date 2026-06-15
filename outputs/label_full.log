@@ -1,0 +1,192 @@
+[14:12:41] Device: mps
+[14:12:41] Loading solver Qwen/Qwen2.5-Coder-1.5B-Instruct ...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 7047.53it/s]
+[14:12:44] Labeling 181 tasks, K=8 fixes each (1448 generations).
+[14:12:44] In-band = 1 <= n_pass <= 3.
+[14:12:44] ======================================================================
+[14:13:50] [1/181] merge_sort/easy: 8/8 pass -> TOO EASY (label=0) | 66.2s | in_band=0 | ETA 3:18:33
+[14:14:59] [2/181] merge_sort/easy: 5/8 pass -> TOO EASY (label=0) | 68.3s | in_band=0 | ETA 3:20:39
+[14:15:58] [3/181] merge_sort/easy: 0/8 pass -> TOO HARD (label=0) | 59.5s | in_band=0 | ETA 3:11:51
+[14:16:47] [4/181] merge_sort/easy: 2/8 pass -> IN-BAND (label=1) | 49.1s | in_band=1 | ETA 2:59:16
+[14:17:53] [5/181] merge_sort/easy: 3/8 pass -> IN-BAND (label=1) | 65.3s | in_band=2 | ETA 3:00:56
+[14:18:34] [6/181] merge_sort/easy: 5/8 pass -> TOO EASY (label=0) | 41.4s | in_band=2 | ETA 2:50:02
+[14:19:35] [7/181] merge_sort/medium: 6/8 pass -> TOO EASY (label=0) | 60.7s | in_band=2 | ETA 2:50:04
+[14:20:32] [8/181] merge_sort/medium: 6/8 pass -> TOO EASY (label=0) | 56.9s | in_band=2 | ETA 2:48:26
+[14:21:34] [9/181] merge_sort/medium: 4/8 pass -> TOO EASY (label=0) | 62.0s | in_band=2 | ETA 2:48:37
+[14:22:13] [10/181] merge_sort/medium: 4/8 pass -> TOO EASY (label=0) | 39.7s | in_band=2 | ETA 2:42:10
+[14:23:04] [11/181] merge_sort/hard: 0/8 pass -> TOO HARD (label=0) | 50.7s | in_band=2 | ETA 2:39:38
+[14:23:50] [12/181] merge_sort/hard: 0/8 pass -> TOO HARD (label=0) | 45.4s | in_band=2 | ETA 2:36:08
+[14:24:45] [13/181] merge_sort/hard: 6/8 pass -> TOO EASY (label=0) | 55.9s | in_band=2 | ETA 2:35:18
+[14:25:31] [14/181] merge_sort/hard: 2/8 pass -> IN-BAND (label=1) | 45.8s | in_band=3 | ETA 2:32:28
+[14:26:32] [15/181] merge_sort/hard: 2/8 pass -> IN-BAND (label=1) | 60.8s | in_band=4 | ETA 2:32:39
+[14:27:09] [16/181] merge_sort/hard: 7/8 pass -> TOO EASY (label=0) | 37.3s | in_band=4 | ETA 2:28:39
+[14:27:39] [17/181] quicksort/easy: 0/8 pass -> TOO HARD (label=0) | 29.7s | in_band=4 | ETA 2:23:51
+[14:28:00] [18/181] quicksort/easy: 0/8 pass -> TOO HARD (label=0) | 21.1s | in_band=4 | ETA 2:18:12
+[14:28:20] [19/181] quicksort/easy: 6/8 pass -> TOO EASY (label=0) | 20.1s | in_band=4 | ETA 2:12:59
+[14:28:44] [20/181] quicksort/easy: 6/8 pass -> TOO EASY (label=0) | 23.4s | in_band=4 | ETA 2:08:42
+[14:29:07] [21/181] quicksort/easy: 6/8 pass -> TOO EASY (label=0) | 23.3s | in_band=4 | ETA 2:04:46
+[14:29:47] [22/181] quicksort/easy: 8/8 pass -> TOO EASY (label=0) | 39.7s | in_band=4 | ETA 2:03:07
+[14:30:09] [23/181] quicksort/medium: 4/8 pass -> TOO EASY (label=0) | 22.3s | in_band=4 | ETA 1:59:35
+[14:31:19] [24/181] quicksort/medium: 0/8 pass -> TOO HARD (label=0) | 70.4s | in_band=4 | ETA 2:01:33
+[14:31:42] [25/181] quicksort/medium: 8/8 pass -> TOO EASY (label=0) | 22.9s | in_band=4 | ETA 1:58:20
+[14:32:05] [26/181] quicksort/medium: 4/8 pass -> TOO EASY (label=0) | 22.6s | in_band=4 | ETA 1:55:18
+[14:32:25] [27/181] quicksort/hard: 8/8 pass -> TOO EASY (label=0) | 20.3s | in_band=4 | ETA 1:52:14
+[14:32:52] [28/181] quicksort/hard: 2/8 pass -> IN-BAND (label=1) | 27.2s | in_band=5 | ETA 1:50:00
+[14:33:37] [29/181] quicksort/hard: 0/8 pass -> TOO HARD (label=0) | 44.6s | in_band=5 | ETA 1:49:25
+[14:34:03] [30/181] quicksort/hard: 0/8 pass -> TOO HARD (label=0) | 26.1s | in_band=5 | ETA 1:47:15
+[14:35:05] [31/181] binary_search/easy: 4/8 pass -> TOO EASY (label=0) | 62.0s | in_band=5 | ETA 1:48:07
+[14:35:29] [32/181] binary_search/easy: 8/8 pass -> TOO EASY (label=0) | 23.8s | in_band=5 | ETA 1:45:53
+[14:35:49] [33/181] binary_search/easy: 2/8 pass -> IN-BAND (label=1) | 20.4s | in_band=6 | ETA 1:43:30
+[14:36:13] [34/181] binary_search/easy: 8/8 pass -> TOO EASY (label=0) | 23.9s | in_band=6 | ETA 1:41:30
+[14:36:49] [35/181] binary_search/easy: 8/8 pass -> TOO EASY (label=0) | 36.3s | in_band=6 | ETA 1:40:27
+[14:37:09] [36/181] binary_search/easy: 8/8 pass -> TOO EASY (label=0) | 20.1s | in_band=6 | ETA 1:38:20
+[14:37:29] [37/181] binary_search/easy: 5/8 pass -> TOO EASY (label=0) | 20.0s | in_band=6 | ETA 1:36:19
+[14:38:25] [38/181] binary_search/medium: 8/8 pass -> TOO EASY (label=0) | 55.6s | in_band=6 | ETA 1:36:37
+[14:38:50] [39/181] binary_search/medium: 8/8 pass -> TOO EASY (label=0) | 24.8s | in_band=6 | ETA 1:34:59
+[14:39:13] [40/181] binary_search/medium: 3/8 pass -> IN-BAND (label=1) | 23.2s | in_band=7 | ETA 1:33:19
+[14:39:33] [41/181] binary_search/medium: 2/8 pass -> IN-BAND (label=1) | 20.0s | in_band=8 | ETA 1:31:32
+[14:39:55] [42/181] binary_search/medium: 0/8 pass -> TOO HARD (label=0) | 21.8s | in_band=8 | ETA 1:29:55
+[14:40:17] [43/181] binary_search/hard: 2/8 pass -> IN-BAND (label=1) | 22.4s | in_band=9 | ETA 1:28:24
+[14:40:43] [44/181] binary_search/hard: 8/8 pass -> TOO EASY (label=0) | 26.3s | in_band=9 | ETA 1:27:08
+[14:41:54] [45/181] binary_search/hard: 1/8 pass -> IN-BAND (label=1) | 71.1s | in_band=10 | ETA 1:28:09
+[14:42:30] [46/181] binary_search/hard: 3/8 pass -> IN-BAND (label=1) | 35.7s | in_band=11 | ETA 1:27:21
+[14:43:19] [47/181] binary_search/hard: 7/8 pass -> TOO EASY (label=0) | 48.4s | in_band=11 | ETA 1:27:09
+[14:44:10] [48/181] binary_search/hard: 1/8 pass -> IN-BAND (label=1) | 51.9s | in_band=12 | ETA 1:27:06
+[14:44:36] [49/181] binary_search/hard: 8/8 pass -> TOO EASY (label=0) | 25.4s | in_band=12 | ETA 1:25:49
+[14:45:14] [50/181] bubble_sort/easy: 6/8 pass -> TOO EASY (label=0) | 38.0s | in_band=12 | ETA 1:25:07
+[14:45:55] [51/181] bubble_sort/easy: 8/8 pass -> TOO EASY (label=0) | 41.1s | in_band=12 | ETA 1:24:34
+[14:46:30] [52/181] bubble_sort/easy: 1/8 pass -> IN-BAND (label=1) | 34.8s | in_band=13 | ETA 1:23:44
+[14:46:51] [53/181] bubble_sort/easy: 6/8 pass -> TOO EASY (label=0) | 21.6s | in_band=13 | ETA 1:22:23
+[14:47:13] [54/181] bubble_sort/easy: 8/8 pass -> TOO EASY (label=0) | 22.0s | in_band=13 | ETA 1:21:06
+[14:47:52] [55/181] bubble_sort/easy: 7/8 pass -> TOO EASY (label=0) | 39.1s | in_band=13 | ETA 1:20:29
+[14:48:15] [56/181] bubble_sort/easy: 0/8 pass -> TOO HARD (label=0) | 22.5s | in_band=13 | ETA 1:19:15
+[14:48:53] [57/181] bubble_sort/medium: 6/8 pass -> TOO EASY (label=0) | 38.6s | in_band=13 | ETA 1:18:38
+[14:49:12] [58/181] bubble_sort/medium: 8/8 pass -> TOO EASY (label=0) | 18.5s | in_band=13 | ETA 1:17:19
+[14:49:34] [59/181] insertion_sort/easy: 5/8 pass -> TOO EASY (label=0) | 22.3s | in_band=13 | ETA 1:16:09
+[14:49:57] [60/181] insertion_sort/easy: 8/8 pass -> TOO EASY (label=0) | 22.3s | in_band=13 | ETA 1:15:01
+[14:50:20] [61/181] insertion_sort/easy: 4/8 pass -> TOO EASY (label=0) | 23.6s | in_band=13 | ETA 1:13:57
+[14:50:49] [62/181] insertion_sort/easy: 8/8 pass -> TOO EASY (label=0) | 29.2s | in_band=13 | ETA 1:13:05
+[14:51:49] [63/181] insertion_sort/easy: 2/8 pass -> IN-BAND (label=1) | 59.8s | in_band=14 | ETA 1:13:11
+[14:52:15] [64/181] insertion_sort/easy: 7/8 pass -> TOO EASY (label=0) | 25.6s | in_band=14 | ETA 1:12:13
+[14:52:40] [65/181] insertion_sort/medium: 5/8 pass -> TOO EASY (label=0) | 24.9s | in_band=14 | ETA 1:11:14
+[14:53:05] [66/181] insertion_sort/medium: 6/8 pass -> TOO EASY (label=0) | 25.4s | in_band=14 | ETA 1:10:17
+[14:53:30] [67/181] insertion_sort/medium: 6/8 pass -> TOO EASY (label=0) | 24.6s | in_band=14 | ETA 1:09:20
+[14:53:50] [68/181] insertion_sort/medium: 7/8 pass -> TOO EASY (label=0) | 20.1s | in_band=14 | ETA 1:08:17
+[14:54:18] [69/181] insertion_sort/medium: 8/8 pass -> TOO EASY (label=0) | 28.1s | in_band=14 | ETA 1:07:27
+[14:54:44] [70/181] insertion_sort/medium: 7/8 pass -> TOO EASY (label=0) | 26.6s | in_band=14 | ETA 1:06:36
+[14:55:18] [71/181] insertion_sort/medium: 3/8 pass -> IN-BAND (label=1) | 34.0s | in_band=15 | ETA 1:05:57
+[14:55:48] [72/181] insertion_sort/medium: 8/8 pass -> TOO EASY (label=0) | 29.7s | in_band=15 | ETA 1:05:11
+[14:56:15] [73/181] insertion_sort/medium: 8/8 pass -> TOO EASY (label=0) | 26.4s | in_band=15 | ETA 1:04:21
+[14:56:56] [74/181] insertion_sort/hard: 3/8 pass -> IN-BAND (label=1) | 41.4s | in_band=16 | ETA 1:03:54
+[14:57:19] [75/181] insertion_sort/hard: 1/8 pass -> IN-BAND (label=1) | 23.3s | in_band=17 | ETA 1:03:00
+[14:58:09] [76/181] insertion_sort/hard: 0/8 pass -> TOO HARD (label=0) | 49.2s | in_band=17 | ETA 1:02:43
+[14:58:30] [77/181] insertion_sort/hard: 5/8 pass -> TOO EASY (label=0) | 21.6s | in_band=17 | ETA 1:01:48
+[14:59:20] [78/181] insertion_sort/hard: 7/8 pass -> TOO EASY (label=0) | 49.9s | in_band=17 | ETA 1:01:31
+[14:59:49] [79/181] insertion_sort/hard: 0/8 pass -> TOO HARD (label=0) | 28.8s | in_band=17 | ETA 1:00:46
+[15:00:04] [80/181] linear_search/easy: 5/8 pass -> TOO EASY (label=0) | 14.7s | in_band=17 | ETA 0:59:44
+[15:00:13] [81/181] linear_search/easy: 8/8 pass -> TOO EASY (label=0) | 9.1s | in_band=17 | ETA 0:58:36
+[15:00:22] [82/181] linear_search/easy: 8/8 pass -> TOO EASY (label=0) | 9.1s | in_band=17 | ETA 0:57:29
+[15:00:31] [83/181] linear_search/easy: 7/8 pass -> TOO EASY (label=0) | 9.7s | in_band=17 | ETA 0:56:25
+[15:00:41] [84/181] linear_search/easy: 6/8 pass -> TOO EASY (label=0) | 9.1s | in_band=17 | ETA 0:55:21
+[15:00:50] [85/181] linear_search/easy: 8/8 pass -> TOO EASY (label=0) | 9.1s | in_band=17 | ETA 0:54:18
+[15:01:34] [86/181] linear_search/easy: 7/8 pass -> TOO EASY (label=0) | 44.0s | in_band=17 | ETA 0:53:55
+[15:01:43] [87/181] linear_search/easy: 8/8 pass -> TOO EASY (label=0) | 9.1s | in_band=17 | ETA 0:52:54
+[15:01:54] [88/181] linear_search/medium: 8/8 pass -> TOO EASY (label=0) | 11.2s | in_band=17 | ETA 0:51:57
+[15:02:03] [89/181] linear_search/medium: 8/8 pass -> TOO EASY (label=0) | 9.1s | in_band=17 | ETA 0:50:58
+[15:02:14] [90/181] linear_search/medium: 6/8 pass -> TOO EASY (label=0) | 11.0s | in_band=17 | ETA 0:50:02
+[15:02:26] [91/181] linear_search/medium: 2/8 pass -> IN-BAND (label=1) | 12.2s | in_band=18 | ETA 0:49:09
+[15:02:36] [92/181] linear_search/hard: 8/8 pass -> TOO EASY (label=0) | 9.6s | in_band=18 | ETA 0:48:14
+[15:02:57] [93/181] linear_search/hard: 8/8 pass -> TOO EASY (label=0) | 20.8s | in_band=18 | ETA 0:47:30
+[15:03:22] [94/181] linear_search/hard: 8/8 pass -> TOO EASY (label=0) | 25.0s | in_band=18 | ETA 0:46:51
+[15:03:35] [95/181] linear_search/hard: 0/8 pass -> TOO HARD (label=0) | 12.9s | in_band=18 | ETA 0:46:01
+[15:04:26] [96/181] gcd/easy: 0/8 pass -> TOO HARD (label=0) | 51.8s | in_band=18 | ETA 0:45:46
+[15:04:42] [97/181] gcd/easy: 5/8 pass -> TOO EASY (label=0) | 15.4s | in_band=18 | ETA 0:44:59
+[15:04:50] [98/181] gcd/easy: 8/8 pass -> TOO EASY (label=0) | 8.4s | in_band=18 | ETA 0:44:07
+[15:05:11] [99/181] gcd/easy: 5/8 pass -> TOO EASY (label=0) | 20.6s | in_band=18 | ETA 0:43:26
+[15:05:21] [100/181] gcd/medium: 7/8 pass -> TOO EASY (label=0) | 10.3s | in_band=18 | ETA 0:42:36
+[15:05:43] [101/181] gcd/medium: 3/8 pass -> IN-BAND (label=1) | 21.5s | in_band=19 | ETA 0:41:57
+[15:06:01] [102/181] gcd/medium: 7/8 pass -> TOO EASY (label=0) | 18.3s | in_band=19 | ETA 0:41:15
+[15:06:51] [103/181] gcd/medium: 2/8 pass -> IN-BAND (label=1) | 50.5s | in_band=20 | ETA 0:40:58
+[15:07:42] [104/181] gcd/medium: 4/8 pass -> TOO EASY (label=0) | 50.2s | in_band=20 | ETA 0:40:41
+[15:07:53] [105/181] gcd/medium: 8/8 pass -> TOO EASY (label=0) | 11.7s | in_band=20 | ETA 0:39:55
+[15:08:44] [106/181] gcd/medium: 0/8 pass -> TOO HARD (label=0) | 50.6s | in_band=20 | ETA 0:39:37
+[15:09:19] [107/181] gcd/medium: 4/8 pass -> TOO EASY (label=0) | 35.3s | in_band=20 | ETA 0:39:07
+[15:09:42] [108/181] gcd/hard: 7/8 pass -> TOO EASY (label=0) | 23.4s | in_band=20 | ETA 0:38:30
+[15:10:05] [109/181] gcd/hard: 1/8 pass -> IN-BAND (label=1) | 22.8s | in_band=21 | ETA 0:37:52
+[15:10:19] [110/181] gcd/hard: 8/8 pass -> TOO EASY (label=0) | 14.0s | in_band=21 | ETA 0:37:10
+[15:11:31] [111/181] gcd/hard: 2/8 pass -> IN-BAND (label=1) | 72.2s | in_band=22 | ETA 0:37:04
+[15:12:19] [112/181] fibonacci/easy: 1/8 pass -> IN-BAND (label=1) | 47.8s | in_band=23 | ETA 0:36:42
+[15:12:55] [113/181] fibonacci/easy: 2/8 pass -> IN-BAND (label=1) | 35.3s | in_band=24 | ETA 0:36:12
+[15:13:15] [114/181] fibonacci/easy: 8/8 pass -> TOO EASY (label=0) | 20.9s | in_band=24 | ETA 0:35:34
+[15:13:46] [115/181] fibonacci/easy: 2/8 pass -> IN-BAND (label=1) | 30.9s | in_band=25 | ETA 0:35:01
+[15:14:12] [116/181] fibonacci/easy: 1/8 pass -> IN-BAND (label=1) | 25.2s | in_band=26 | ETA 0:34:26
+[15:14:44] [117/181] fibonacci/easy: 0/8 pass -> TOO HARD (label=0) | 32.4s | in_band=26 | ETA 0:33:54
+[15:15:18] [118/181] fibonacci/easy: 5/8 pass -> TOO EASY (label=0) | 33.8s | in_band=26 | ETA 0:33:23
+[15:15:48] [119/181] fibonacci/easy: 2/8 pass -> IN-BAND (label=1) | 29.8s | in_band=27 | ETA 0:32:51
+[15:16:24] [120/181] fibonacci/easy: 2/8 pass -> IN-BAND (label=1) | 36.6s | in_band=28 | ETA 0:32:21
+[15:16:45] [121/181] fibonacci/easy: 1/8 pass -> IN-BAND (label=1) | 21.1s | in_band=29 | ETA 0:31:44
+[15:17:06] [122/181] fibonacci/easy: 1/8 pass -> IN-BAND (label=1) | 21.0s | in_band=30 | ETA 0:31:07
+[15:17:40] [123/181] fibonacci/medium: 0/8 pass -> TOO HARD (label=0) | 33.7s | in_band=30 | ETA 0:30:37
+[15:18:06] [124/181] fibonacci/medium: 4/8 pass -> TOO EASY (label=0) | 26.1s | in_band=30 | ETA 0:30:02
+[15:18:24] [125/181] fibonacci/medium: 4/8 pass -> TOO EASY (label=0) | 18.4s | in_band=30 | ETA 0:29:25
+[15:19:04] [126/181] fibonacci/medium: 2/8 pass -> IN-BAND (label=1) | 39.7s | in_band=31 | ETA 0:28:57
+[15:19:26] [127/181] fibonacci/medium: 2/8 pass -> IN-BAND (label=1) | 21.8s | in_band=32 | ETA 0:28:21
+[15:20:19] [128/181] fibonacci/medium: 1/8 pass -> IN-BAND (label=1) | 52.6s | in_band=33 | ETA 0:27:58
+[15:20:40] [129/181] fibonacci/medium: 6/8 pass -> TOO EASY (label=0) | 21.0s | in_band=33 | ETA 0:27:22
+[15:21:04] [130/181] fibonacci/medium: 3/8 pass -> IN-BAND (label=1) | 24.1s | in_band=34 | ETA 0:26:48
+[15:21:19] [131/181] fibonacci/medium: 3/8 pass -> IN-BAND (label=1) | 15.6s | in_band=35 | ETA 0:26:10
+[15:21:40] [132/181] fibonacci/medium: 6/8 pass -> TOO EASY (label=0) | 20.5s | in_band=35 | ETA 0:25:35
+[15:22:09] [133/181] fibonacci/hard: 0/8 pass -> TOO HARD (label=0) | 29.2s | in_band=35 | ETA 0:25:03
+[15:22:26] [134/181] fibonacci/hard: 1/8 pass -> IN-BAND (label=1) | 17.5s | in_band=36 | ETA 0:24:26
+[15:22:44] [135/181] fibonacci/hard: 0/8 pass -> TOO HARD (label=0) | 17.9s | in_band=36 | ETA 0:23:51
+[15:23:24] [136/181] fibonacci/hard: 5/8 pass -> TOO EASY (label=0) | 39.7s | in_band=36 | ETA 0:23:22
+[15:23:45] [137/181] fibonacci/hard: 2/8 pass -> IN-BAND (label=1) | 20.7s | in_band=37 | ETA 0:22:48
+[15:24:02] [138/181] fibonacci/hard: 0/8 pass -> TOO HARD (label=0) | 17.5s | in_band=37 | ETA 0:22:12
+[15:24:24] [139/181] fibonacci/hard: 5/8 pass -> TOO EASY (label=0) | 21.7s | in_band=37 | ETA 0:21:39
+[15:24:41] [140/181] fibonacci/hard: 2/8 pass -> IN-BAND (label=1) | 17.0s | in_band=38 | ETA 0:21:04
+[15:24:56] [141/181] fibonacci/hard: 2/8 pass -> IN-BAND (label=1) | 15.7s | in_band=39 | ETA 0:20:28
+[15:25:11] [142/181] is_palindrome/easy: 8/8 pass -> TOO EASY (label=0) | 14.9s | in_band=39 | ETA 0:19:53
+[15:25:28] [143/181] is_palindrome/easy: 6/8 pass -> TOO EASY (label=0) | 16.7s | in_band=39 | ETA 0:19:19
+[15:26:04] [144/181] is_palindrome/easy: 0/8 pass -> TOO HARD (label=0) | 35.7s | in_band=39 | ETA 0:18:50
+[15:26:19] [145/181] is_palindrome/easy: 8/8 pass -> TOO EASY (label=0) | 15.6s | in_band=39 | ETA 0:18:16
+[15:26:34] [146/181] is_palindrome/easy: 8/8 pass -> TOO EASY (label=0) | 14.6s | in_band=39 | ETA 0:17:41
+[15:26:48] [147/181] is_palindrome/easy: 8/8 pass -> TOO EASY (label=0) | 14.2s | in_band=39 | ETA 0:17:07
+[15:27:03] [148/181] is_palindrome/easy: 8/8 pass -> TOO EASY (label=0) | 14.5s | in_band=39 | ETA 0:16:34
+[15:27:17] [149/181] is_palindrome/easy: 8/8 pass -> TOO EASY (label=0) | 14.2s | in_band=39 | ETA 0:16:00
+[15:27:32] [150/181] is_palindrome/easy: 1/8 pass -> IN-BAND (label=1) | 15.4s | in_band=40 | ETA 0:15:27
+[15:27:48] [151/181] is_palindrome/easy: 8/8 pass -> TOO EASY (label=0) | 15.6s | in_band=40 | ETA 0:14:54
+[15:28:03] [152/181] is_palindrome/easy: 8/8 pass -> TOO EASY (label=0) | 15.3s | in_band=40 | ETA 0:14:22
+[15:28:24] [153/181] is_palindrome/medium: 8/8 pass -> TOO EASY (label=0) | 20.8s | in_band=40 | ETA 0:13:50
+[15:28:39] [154/181] is_palindrome/medium: 8/8 pass -> TOO EASY (label=0) | 14.6s | in_band=40 | ETA 0:13:18
+[15:28:54] [155/181] is_palindrome/medium: 8/8 pass -> TOO EASY (label=0) | 15.7s | in_band=40 | ETA 0:12:46
+[15:29:09] [156/181] is_palindrome/medium: 8/8 pass -> TOO EASY (label=0) | 14.9s | in_band=40 | ETA 0:12:14
+[15:29:38] [157/181] is_palindrome/hard: 0/8 pass -> TOO HARD (label=0) | 28.7s | in_band=40 | ETA 0:11:45
+[15:30:02] [158/181] is_palindrome/hard: 0/8 pass -> TOO HARD (label=0) | 23.7s | in_band=40 | ETA 0:11:15
+[15:30:20] [159/181] max_subarray/easy: 4/8 pass -> TOO EASY (label=0) | 18.5s | in_band=40 | ETA 0:10:44
+[15:30:51] [160/181] max_subarray/easy: 0/8 pass -> TOO HARD (label=0) | 31.1s | in_band=40 | ETA 0:10:15
+[15:31:11] [161/181] max_subarray/easy: 6/8 pass -> TOO EASY (label=0) | 20.0s | in_band=40 | ETA 0:09:44
+[15:31:28] [162/181] max_subarray/easy: 2/8 pass -> IN-BAND (label=1) | 17.1s | in_band=41 | ETA 0:09:14
+[15:31:42] [163/181] max_subarray/easy: 7/8 pass -> TOO EASY (label=0) | 14.1s | in_band=41 | ETA 0:08:43
+[15:31:57] [164/181] max_subarray/easy: 1/8 pass -> IN-BAND (label=1) | 14.6s | in_band=42 | ETA 0:08:12
+[15:32:16] [165/181] max_subarray/easy: 1/8 pass -> IN-BAND (label=1) | 19.3s | in_band=43 | ETA 0:07:42
+[15:32:34] [166/181] max_subarray/easy: 0/8 pass -> TOO HARD (label=0) | 18.0s | in_band=43 | ETA 0:07:12
+[15:32:49] [167/181] max_subarray/medium: 8/8 pass -> TOO EASY (label=0) | 15.2s | in_band=43 | ETA 0:06:42
+[15:33:05] [168/181] max_subarray/medium: 7/8 pass -> TOO EASY (label=0) | 15.6s | in_band=43 | ETA 0:06:13
+[15:33:37] [169/181] max_subarray/medium: 4/8 pass -> TOO EASY (label=0) | 31.6s | in_band=43 | ETA 0:05:44
+[15:33:58] [170/181] max_subarray/medium: 1/8 pass -> IN-BAND (label=1) | 21.3s | in_band=44 | ETA 0:05:15
+[15:34:47] [171/181] max_subarray/medium: 3/8 pass -> IN-BAND (label=1) | 49.2s | in_band=45 | ETA 0:04:47
+[15:35:05] [172/181] max_subarray/medium: 7/8 pass -> TOO EASY (label=0) | 17.7s | in_band=45 | ETA 0:04:18
+[15:35:40] [173/181] max_subarray/medium: 1/8 pass -> IN-BAND (label=1) | 34.8s | in_band=46 | ETA 0:03:50
+[15:36:01] [174/181] max_subarray/medium: 3/8 pass -> IN-BAND (label=1) | 21.4s | in_band=47 | ETA 0:03:21
+[15:36:19] [175/181] max_subarray/medium: 4/8 pass -> TOO EASY (label=0) | 18.0s | in_band=47 | ETA 0:02:51
+[15:36:45] [176/181] max_subarray/hard: 0/8 pass -> TOO HARD (label=0) | 26.0s | in_band=47 | ETA 0:02:23
+[15:37:37] [177/181] max_subarray/hard: 0/8 pass -> TOO HARD (label=0) | 51.8s | in_band=47 | ETA 0:01:55
+[15:37:54] [178/181] max_subarray/hard: 0/8 pass -> TOO HARD (label=0) | 17.1s | in_band=47 | ETA 0:01:26
+[15:38:18] [179/181] max_subarray/hard: 0/8 pass -> TOO HARD (label=0) | 24.0s | in_band=47 | ETA 0:00:57
+[15:38:36] [180/181] max_subarray/hard: 3/8 pass -> IN-BAND (label=1) | 17.6s | in_band=48 | ETA 0:00:28
+[15:39:10] [181/181] max_subarray/hard: 0/8 pass -> TOO HARD (label=0) | 34.1s | in_band=48 | ETA 0:00:00
+[15:39:10] ======================================================================
+[15:39:10] DONE in 1:26:25. Wrote 181 labels to outputs/labels/labels.jsonl
+[15:39:10] Band distribution: {'too_hard(<lo)': 30, 'in_band': 48, 'too_easy(>hi)': 103}
+[15:39:10] In-band: 48/181 = 26.5%

@@ -1,0 +1,69 @@
+[16:53:26] Config: {'iters': 4, 'gens_per_algo': 12, 'eval_per_algo': 6, 'thresh': 0.5, 'epochs': 2, 'lr': 0.0001}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 6960.00it/s]
+[16:59:56] [iter 0 / baseline] probe-in-band=18% mean_reward=0.205 valid=57%
+[17:10:56] [iter 1] collected 19 winners from 120 gens
+/Users/prana/Desktop/Startup/RL Probes/src/rl/loop.py:57: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:839.)
+  losses.append(float(loss))
+[17:17:10] [iter 1] train_loss=0.275 | probe-in-band=26% mean_reward=0.281 valid=72%
+[17:27:43] [iter 2] collected 28 winners from 120 gens
+[17:36:30] [iter 2] train_loss=0.245 | probe-in-band=35% mean_reward=0.378 valid=80%
+[17:45:31] [iter 3] collected 26 winners from 120 gens
+[17:55:01] [iter 3] train_loss=0.234 | probe-in-band=33% mean_reward=0.368 valid=85%
+[18:04:45] [iter 4] collected 42 winners from 120 gens
+Python(67817) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(67818) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(67855) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(68215) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(68216) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(68217) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(68218) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(68237) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(68238) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(68528) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(68547) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(68548) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(68641) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(68643) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(68755) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(68921) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(68922) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(68941) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(68942) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(68943) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(68944) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69129) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69130) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69149) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69150) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69151) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69152) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69339) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69340) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69341) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69360) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69361) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69362) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69604) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69605) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69606) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69608) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69633) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69803) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69804) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69823) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69824) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69825) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69989) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69990) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69991) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(69992) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(70011) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(70012) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(70414) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(70416) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(70435) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(70436) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+[18:12:59] [iter 4] train_loss=0.254 | probe-in-band=55% mean_reward=0.535 valid=78%
+[18:13:00] Saved LoRA adapter -> /Users/prana/Desktop/Startup/RL Probes/outputs/rl_adapter

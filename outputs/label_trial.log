@@ -1,0 +1,26 @@
+[14:04:05] Device: mps
+[14:04:05] Loading solver Qwen/Qwen2.5-Coder-1.5B-Instruct ...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 7820.66it/s]
+[14:04:09] Labeling 15 tasks, K=8 fixes each (120 generations).
+[14:04:09] In-band = 1 <= n_pass <= 3.
+[14:04:09] ======================================================================
+[14:04:23] [1/15] gcd/easy: 7/8 pass -> TOO EASY (label=0) | 14.0s | in_band=0 | ETA 0:03:15
+[14:05:07] [2/15] gcd/hard: 5/8 pass -> TOO EASY (label=0) | 44.4s | in_band=0 | ETA 0:06:19
+[14:06:02] [3/15] merge_sort/hard: 3/8 pass -> IN-BAND (label=1) | 54.4s | in_band=1 | ETA 0:07:30
+[14:06:37] [4/15] insertion_sort/medium: 3/8 pass -> IN-BAND (label=1) | 35.9s | in_band=2 | ETA 0:06:48
+[14:06:57] [5/15] fibonacci/medium: 5/8 pass -> TOO EASY (label=0) | 19.2s | in_band=2 | ETA 0:05:35
+[14:07:14] [6/15] fibonacci/medium: 3/8 pass -> IN-BAND (label=1) | 17.4s | in_band=3 | ETA 0:04:37
+[14:07:41] [7/15] gcd/medium: 4/8 pass -> TOO EASY (label=0) | 26.6s | in_band=3 | ETA 0:04:02
+[14:08:31] [8/15] insertion_sort/hard: 5/8 pass -> TOO EASY (label=0) | 50.1s | in_band=3 | ETA 0:03:49
+[14:09:04] [9/15] fibonacci/medium: 0/8 pass -> TOO HARD (label=0) | 32.7s | in_band=3 | ETA 0:03:16
+[14:09:14] [10/15] linear_search/hard: 8/8 pass -> TOO EASY (label=0) | 10.9s | in_band=3 | ETA 0:02:32
+[14:09:42] [11/15] is_palindrome/easy: 1/8 pass -> IN-BAND (label=1) | 27.7s | in_band=4 | ETA 0:02:01
+[14:10:08] [12/15] bubble_sort/easy: 3/8 pass -> IN-BAND (label=1) | 25.7s | in_band=5 | ETA 0:01:29
+[14:10:29] [13/15] fibonacci/medium: 3/8 pass -> IN-BAND (label=1) | 21.1s | in_band=6 | ETA 0:00:58
+[14:11:12] [14/15] binary_search/easy: 8/8 pass -> TOO EASY (label=0) | 43.0s | in_band=6 | ETA 0:00:30
+[14:11:36] [15/15] insertion_sort/medium: 8/8 pass -> TOO EASY (label=0) | 23.9s | in_band=6 | ETA 0:00:00
+[14:11:36] ======================================================================
+[14:11:36] DONE in 0:07:27. Wrote 15 labels to outputs/labels/labels_trial.jsonl
+[14:11:36] Band distribution: {'too_hard(<lo)': 1, 'in_band': 6, 'too_easy(>hi)': 8}
+[14:11:36] In-band: 6/15 = 40.0%
